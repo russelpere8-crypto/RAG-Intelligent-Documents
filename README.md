@@ -2,11 +2,7 @@
 
 **Système intelligent de recherche sémantique et de question-réponse sur des documents PDF et TXT, basé sur une architecture Retrieval-Augmented Generation (RAG).**
 
-<p align="center">
-  <a href="https://github.com/russelpere8-crypto/RAG-Intelligent-Documents/releases/download/v1.0.0/DEMONSTRATION.mp4">
-    <img src="docs/images/RAG_IMAGE.PNG" width="850" alt="Démonstration de RAG Intelligent Documents">
-  </a>
-</p>
+https://github.com/user-attachments/assets/dd5571e6-d401-49db-94a3-a2795c65fe40
 
 [![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
