@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-intelligent-documents"
+version = "0.1.0"
+description = "Assistant intelligent RAG sur des documents"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain",
+    "langchain-core",
+    "langchain-text-splitters",
+    "langchain-qdrant",
+    "qdrant-client",
+    "pymupdf",
+    "sentence-transformers",
+    "fastapi",
+    "uvicorn[standard]",
+    "streamlit",
+    "python-dotenv",
+    "python-multipart",
+    "google-genai>=3.11.1",
+    "requests>=2.34.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
