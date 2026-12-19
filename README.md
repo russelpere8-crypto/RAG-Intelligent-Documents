@@ -10,6 +10,7 @@
 <p align="center">
   <strong>▶ CLIQUEZ SUR L'IMAGE POUR VOIR LA DÉMONSTRATION VIDÉO</strong>
 </p>
+
 [![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/Interface-Streamlit-FF4B4B?logo=streamlit)](https://streamlit.io/)
