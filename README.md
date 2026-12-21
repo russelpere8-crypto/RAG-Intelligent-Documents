@@ -2,7 +2,11 @@
 
 **Système intelligent de recherche sémantique et de question-réponse sur des documents PDF et TXT, basé sur une architecture Retrieval-Augmented Generation (RAG).**
 
-https://github.com/user-attachments/assets/dd5571e6-d401-49db-94a3-a2795c65fe40
+## Aperçu de l'application
+
+
+https://github.com/user-attachments/assets/8e893db7-72bf-48dd-80d4-91ec8c7e3068
+
 
 [![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
@@ -135,16 +139,6 @@ RAG-Intelligent-Documents/
 ├── .gitignore
 └── README.md
 ```
-## Aperçu de l'application
-
-### Interface principale
-![Interface RAG](docs/images/RAG_IMAGE.PNG)
-
-### Question et réponse générée
-![Requête utilisateur](docs/images/REQUETE_1.PNG)
-
-### Recherche sémantique et scores
-![Scores de similarité](docs/images/Score_similarite.PNG)
 
 ## Installation et configuration
 
