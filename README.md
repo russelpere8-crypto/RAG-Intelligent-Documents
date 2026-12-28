@@ -2,15 +2,6 @@
 
 **Système intelligent de recherche sémantique et de question-réponse sur des documents PDF et TXT, basé sur une architecture Retrieval-Augmented Generation (RAG).**
 
-## Aperçu de l'application
-
-
-
-
-https://github.com/user-attachments/assets/fc9c1b8e-84ce-4157-8007-d109fb4f882f
-
-
-
 
 [![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
@@ -27,6 +18,18 @@ RAG Intelligent Documents est une application qui permet d'interroger des docume
 Le système transforme les documents en représentations vectorielles, recherche les passages sémantiquement pertinents et transmet le contexte récupéré à un modèle de langage afin de générer une réponse contextualisée.
 
 L'objectif est de limiter les hallucinations en imposant au modèle de répondre exclusivement à partir des informations présentes dans les documents fournis.
+
+
+
+## Aperçu de l'application
+
+
+
+
+https://github.com/user-attachments/assets/fc9c1b8e-84ce-4157-8007-d109fb4f882f
+
+
+
 
 ## Fonctionnalités
 
