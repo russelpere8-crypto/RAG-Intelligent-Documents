@@ -25,9 +25,7 @@ L'objectif est de limiter les hallucinations en imposant au modèle de répondre
 
 
 
-
-https://github.com/user-attachments/assets/fc9c1b8e-84ce-4157-8007-d109fb4f882f
-
+https://github.com/user-attachments/assets/415cf499-5ca9-43a9-b992-7f935c00e3ac
 
 
 
